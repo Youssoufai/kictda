@@ -16,11 +16,11 @@ const otherServices = ['Report Generation'];
 const initiatives = [
   'Kogi Digital Bridge',
   'Kogi Smart Government House',
-  'Eye on Kogi',
+  'HealthCloud Kogi',
   'Data Science Fellowship',
   'Kogi Data Revolution',
   'Invest in Kogi',
-  'Made in Kogi',
+  'AMP Kogi',
 ];
 
 export default function ServicesPage() {
