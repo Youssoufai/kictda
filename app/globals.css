@@ -1,39 +1,153 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #030712;
+  --foreground: #f8fafc;
+  --font-lato: "Lato", sans-serif;
+}
+
+.lato-thin {
+  font-family: var(--font-lato);
+  font-weight: 100;
+  font-style: normal;
+}
+
+.lato-light {
+  font-family: var(--font-lato);
+  font-weight: 300;
+  font-style: normal;
+}
+
+.lato-regular {
+  font-family: var(--font-lato);
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-bold {
+  font-family: var(--font-lato);
+  font-weight: 700;
+  font-style: normal;
+}
+
+.lato-black {
+  font-family: var(--font-lato);
+  font-weight: 900;
+  font-style: normal;
+}
+
+.lato-thin-italic {
+  font-family: var(--font-lato);
+  font-weight: 100;
+  font-style: italic;
+}
+
+.lato-light-italic {
+  font-family: var(--font-lato);
+  font-weight: 300;
+  font-style: italic;
+}
+
+.lato-regular-italic {
+  font-family: var(--font-lato);
+  font-weight: 400;
+  font-style: italic;
+}
+
+.lato-bold-italic {
+  font-family: var(--font-lato);
+  font-weight: 700;
+  font-style: italic;
+}
+
+.lato-black-italic {
+  font-family: var(--font-lato);
+  font-weight: 900;
+  font-style: italic;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-lato);
+  --font-mono: var(--font-geist-mono);
+  --animate-fade-in: fade-in 1.2s ease-out both;
 }
 
 @keyframes fade-in {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(24px);
   }
-
   to {
     opacity: 1;
     transform: translateY(0);
   }
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --animate-fade-in: fade-in 1.5s ease-out;
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@keyframes pulse-soft {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.04); opacity: 1; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  background: #f4f7f9;
+  color: #0f172a;
+  font-family: var(--font-lato), sans-serif;
+}
+
+body, button, input, textarea, select {
+  font-family: var(--font-lato), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, a {
+  transition: all 0.2s ease;
+}
+
+::selection {
+  background: #16a34a;
+  color: white;
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 3s ease-in-out infinite;
+}
+
+.glass-panel {
+  background: linear-gradient(135deg, rgba(255,255,255,0.12), rgba(255,255,255,0.04));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.section-shell {
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
 }

@@ -1,51 +1,38 @@
-import Image from "next/image";
-import React from "react";
+import Image from 'next/image';
+import Link from 'next/link';
+import { FiArrowRight } from 'react-icons/fi';
 
 export default function LeadershipVision({
-    image = "/images/dg.jpeg",
-    name = "Dr Bashir Tenuche",
-    title = "Director General KICTDA",
-    quote = "Digital empowerment begins with a clear vision and sustained collaboration.",
-    message = "Our mission is to bridge the digital divide, support local innovation, and provide inclusive access to technology for every community in Kogi State.",
-    link = "#",
+  image = '/images/dg.jpeg',
+  name = 'Dr Bashir Tenuche',
+  title = 'Director General KICTDA',
+  quote = 'Digital empowerment begins with a clear vision and sustained collaboration.',
+  message = 'Our mission is to bridge the digital divide, support local innovation and provide inclusive access to technology for every community in Kogi State.',
 }) {
-    return (
-        <section className="bg-black text-white py-20 px-6 lg:px-20">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <div className="relative group">
-                    <div className="overflow-hidden rounded-2xl border border-green-900/30">
-                        <div className="relative w-full min-h-105">
-                            <Image
-                                src={image}
-                                alt={name}
-                                fill
-                                className="object-cover grayscale group-hover:grayscale-0 transition duration-500"
-                            />
-                        </div>
-                    </div>
-
-                    <div className="absolute bottom-0 left-0 w-full p-6 bg-linear-to-t from-black/90 to-transparent">
-                        <h4 className="text-lg font-semibold">{name}</h4>
-                        <p className="text-sm text-green-600 font-semibold">{title}</p>
-                    </div>
-                </div>
-
-                <div>
-                    <span className="inline-block px-4 py-1 mb-6 text-sm rounded-full bg-white/5 border border-white/10 text-gray-300">
-                        LEADERSHIP VISION
-                    </span>
-
-                    <div className="text-green-600 text-6xl leading-none mb-4">“</div>
-
-                    <h2 className="text-3xl lg:text-5xl font-extrabold leading-tight mb-6">{quote}</h2>
-
-                    <p className="text-gray-400 leading-relaxed mb-8 max-w-xl">{message}</p>
-
-                    <a href={link} className="inline-flex items-center gap-2 text-sm uppercase tracking-wide text-white hover:text-green-400">
-                        Read Full Message →
-                    </a>
-                </div>
+  return (
+    <section className="bg-[#030712] px-4 py-20 sm:px-6 lg:px-8">
+      <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
+        <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 p-3">
+          <div className="relative min-h-[420px] overflow-hidden rounded-[1.5rem] sm:min-h-[520px]">
+            <Image src={image} alt={name} fill className="object-cover transition duration-700 hover:scale-105" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#020617] via-transparent to-transparent" />
+            <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
+              <p className="text-sm uppercase tracking-[0.3em] text-emerald-400">Leadership</p>
+              <h3 className="mt-2 text-2xl font-semibold text-white">{name}</h3>
+              <p className="text-sm text-slate-300">{title}</p>
             </div>
-        </section>
-    );
+          </div>
+        </div>
+
+        <div>
+          <p className="text-sm font-semibold uppercase tracking-[0.35em] text-emerald-400">Leadership vision</p>
+          <h2 className="mt-4 text-3xl font-black sm:text-4xl lg:text-5xl">{quote}</h2>
+          <p className="mt-6 text-lg leading-8 text-slate-300">{message}</p>
+          <Link href="/about" className="mt-8 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10">
+            Read full message <FiArrowRight />
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
 }

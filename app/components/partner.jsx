@@ -1,33 +1,21 @@
-import React from 'react'
+import Link from 'next/link';
 
 export default function Partner() {
-    return (
-        <section className="relative overflow-hidden bg-linear-to-r from-[#012b1c] via-[#018a49] to-[#012b1c] py-28 px-6 md:px-12 lg:px-16 border border-gray-800">
-            <div className="absolute inset-0 opacity-20 pointer-events-none">
-                <div className="absolute top-10 left-20 w-72 h-72 bg-emerald-400 blur-[120px] rounded-full"></div>
-                <div className="absolute bottom-10 right-20 w-80 h-80 bg-emerald-300 blur-[140px] rounded-full"></div>
-            </div>
-
-            <div className="relative max-w-6xl mx-auto text-center">
-                <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold uppercase leading-none tracking-tight">
-                    <span className="text-white">Partner With</span>
-                    <span className="text-black"> KICTDA</span>
-                </h2>
-
-                <p className="mt-8 max-w-4xl mx-auto text-lg md:text-2xl text-white/90 leading-relaxed font-medium">
-                    Join us in building a robust digital ecosystem. We welcome
-                    collaborations with tech firms, NGOs, and educational institutions.
-                </p>
-
-                <div className="mt-14 flex flex-col sm:flex-row items-center justify-center gap-6">
-                    <a href="#" className="inline-flex items-center justify-center min-w-70 px-10 py-5 bg-black text-white text-sm md:text-lg font-bold uppercase tracking-[0.15em] rounded-md hover:scale-[1.02] transition duration-300 shadow-lg">
-                        Become a Partner
-                    </a>
-                    <a href="#" className="inline-flex items-center justify-center min-w-70 px-10 py-5 border-2 border-black text-black text-sm md:text-lg font-bold uppercase tracking-[0.15em] rounded-md hover:bg-black hover:text-white transition duration-300">
-                        View Guidelines
-                    </a>
-                </div>
-            </div>
-        </section>
-    )
+  return (
+    <section className="relative overflow-hidden bg-gradient-to-r from-emerald-600 via-emerald-500 to-amber-400 px-4 py-24 sm:px-6 lg:px-8">
+      <div className="absolute inset-0 opacity-20">
+        <div className="absolute left-10 top-10 h-72 w-72 rounded-full bg-white blur-[120px]" />
+        <div className="absolute bottom-6 right-12 h-80 w-80 rounded-full bg-slate-950 blur-[140px]" />
+      </div>
+      <div className="relative mx-auto max-w-6xl text-center">
+        <p className="text-sm font-semibold uppercase tracking-[0.35em] text-slate-950/70">Partnerships</p>
+        <h2 className="mt-4 text-4xl font-black leading-tight text-slate-950 sm:text-5xl lg:text-7xl">Partner with KICTDA to build a smarter digital future.</h2>
+        <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-slate-900">We welcome collaborations with innovators, institutions and private sector leaders to expand digital access and accelerate impact.</p>
+        <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
+          <Link href="/contact" className="rounded-full bg-slate-950 px-7 py-3.5 font-semibold text-white transition hover:-translate-y-0.5">Become a partner</Link>
+          <Link href="/services" className="rounded-full border border-slate-950/20 bg-white/70 px-7 py-3.5 font-semibold text-slate-950 transition hover:bg-white">Explore services</Link>
+        </div>
+      </div>
+    </section>
+  );
 }
