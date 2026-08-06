@@ -32,12 +32,12 @@ function Footer() {
           </div>
 
           <div>
-            <h3 className="text-lg font-semibold text-white">Support</h3>
+            <h3 className="text-lg font-semibold text-white">Subsidiaries & Offices</h3>
             <ul className="mt-6 space-y-3 text-sm text-slate-400">
-              <li><a href="/services" className="transition hover:text-white">Service Portals</a></li>
-              <li><a href="/news" className="transition hover:text-white">Press Releases</a></li>
-              <li><a href="/about" className="transition hover:text-white">Leadership</a></li>
-              <li><a href="/contact" className="transition hover:text-white">Partnerships</a></li>
+              <li><a href="/contact" className="transition hover:text-white">Lokoja Office</a></li>
+              <li><a href="/contact" className="transition hover:text-white">Okene Office</a></li>
+              <li><a href="/contact" className="transition hover:text-white">Kabba Office</a></li>
+              <li><a href="/contact" className="transition hover:text-white">Idah Office</a></li>
             </ul>
           </div>
 
